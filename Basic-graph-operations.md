@@ -1,7 +1,5 @@
 Start here to begin with VivaGraph.JS.
 
-#Basic graph operations
-
 ## Creating a graph
 Create a graph with no edges and no nodes:
 
