@@ -4,23 +4,23 @@ Start here to begin with VivaGraph.JS.
 Create a graph with no edges and no nodes:
 
 ```html
-    <!DOCTYPE html>
-    <html>
-        <head>
-            <title>VivaGraphs test page</title>
-            <script src="../dist/vivagraph.js"></script>
-            <script type='text/javascript'>
-                
-                function onLoad() {
-                    var g = Viva.Graph.graph();
-                }
-                
-            </script>
-        </head>
-        <body onload="onLoad()">
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>VivaGraphs test page</title>
+        <script src="../dist/vivagraph.js"></script>
+        <script type='text/javascript'>
             
-        </body>
-    </html>
+            function onLoad() {
+                var g = Viva.Graph.graph();
+            }
+            
+        </script>
+    </head>
+    <body onload="onLoad()">
+        
+    </body>
+</html>
 ```
 
 By definition, a Graph is a collection of nodes (vertices) and links (also called edges - identified pairs of nodes). In VivaGraph.JS nodes can be any object e.g. a string, a number, a function, another graph or object, and so on. 
