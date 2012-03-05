@@ -52,9 +52,9 @@ Though VivaGraph.JS does not limit you in choosing node type, the most common an
 g.addNode('world', 'custom data'); // Now node 'world' is associated with a string object 'custom data'
 ```
 
-It's better to think of the first parameter as node identifier, and second - its content. 
+It's better to think of the first parameter as node identifier, and second parameter its actual content. 
 
-> Note: if node already present in the graph `addNode()` will augment data object associated with the node. 
+> Note: if node already present in the graph `addNode()` augments data object associated with the node. 
 
 You can also associate arbitrary object with a link using third optional parameter of `addLink()` method:
 
@@ -71,7 +71,7 @@ g.forEachNode(function(node){
 });
 ```
 
-The function takes callback which accepts current node. Node object holds set of internal properties used by layouting algorithms and they are subjects to change in future. But `node.id` and `node.data` correspondingly represent parameters passed to the `g.addNode(id, data)` method and they are guaranteed to persist across library releases.
+The function takes callback which accepts current node. Node object holds set of internal properties used by layouting algorithms which might be changed in future. But `node.id` and `node.data` represent parameters passed to the `g.addNode(id, data)` method and they are guaranteed to persist across library releases.
 
 To enumerate all links in the graph use `forEachLink()` method:
 
