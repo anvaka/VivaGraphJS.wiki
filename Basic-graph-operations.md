@@ -97,7 +97,7 @@ var world = g.getNode('world'); // returns 'world' node
 console.log(world.id, world.data);
 ```
 
-Finally to remove a node or a link from a graph use `removeNode()` or `removeLink()` method correspondingly:
+Finally to remove a node or a link from a graph use `removeNode()` or `removeLink()` correspondingly:
 
 ```javascript
 g.removeNode('space');
