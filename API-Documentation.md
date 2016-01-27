@@ -1,0 +1,3 @@
+Just starting this, might be a while before it's complete...
+
+There should be one section for each module (i.e. renderer, layout, graphics, graph, etc). Each section should link to a child page detailing instantiation arguments and public methods. 
